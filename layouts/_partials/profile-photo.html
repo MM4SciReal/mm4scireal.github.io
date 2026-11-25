@@ -1,0 +1,18 @@
+{{- /*
+  顔写真の URL を返す。使い方: partial "profile-photo.html" (dict "key" "speakers" "image" .image "display" 120)
+
+  key は assets/images/<key>/ のディレクトリ名、display は CSS 上の表示サイズ（px）。
+  原寸は数 MB あるため、表示サイズの 2 倍角の webp に変換して配信する。
+  image が空なら placeholder を返す。
+*/ -}}
+{{- $src := "images/placeholder.svg" | relURL -}}
+{{- with .image -}}
+{{- $asset := resources.Get (printf "images/%s/%s" $.key .) -}}
+{{- if not $asset }}{{ errorf "profile-photo: assets/images/%s/%s が無い" $.key . }}{{ end -}}
+{{- $retina := mul $.display 2 -}}
+{{- /* 元画像が 2 倍角に満たないときは引き伸ばさない */ -}}
+{{- $size := math.Min $asset.Width $asset.Height | int -}}
+{{- if gt $size $retina }}{{ $size = $retina }}{{ end -}}
+{{- $src = ($asset.Fill (printf "%dx%d webp q80 Center" $size $size)).RelPermalink -}}
+{{- end -}}
+{{- return $src -}}

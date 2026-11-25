@@ -1,0 +1,58 @@
+/* Speakers ページ。顔写真を左、講演情報を右に並べる。
+   狭い画面では写真を上に置いて縦積みにする。 */
+.speaker-list .speaker {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 28px;
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 16px;
+}
+
+.speaker-list .speaker:first-child {
+  border-top: none;
+  padding-top: 8px;
+}
+
+.speaker-list .speaker__photo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: var(--tertiary);
+}
+
+/* テーマの .md-content h2（32px）のままだと講演タイトルより目立ちすぎる。 */
+.speaker-list .speaker__name {
+  margin: 0 0 2px;
+  font-size: 22px;
+}
+
+.speaker-list .speaker__affiliation {
+  margin: 0 0 12px;
+  color: var(--secondary);
+}
+
+.speaker-list .speaker__time {
+  color: var(--secondary);
+  font-weight: normal;
+}
+
+@media (max-width: 600px) {
+  .speaker-list .speaker {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.speaker-list .speaker__more {
+  margin-top: 6px;
+}
+
+.speaker-list .speaker__more summary {
+  font-weight: 600;
+}
+
+.speaker-list .speaker__more[open] > summary {
+  margin-bottom: 8px;
+}

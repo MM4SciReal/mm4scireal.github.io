@@ -1,33 +1,57 @@
 # Invited Speakers。表示順はこのファイルの並び順（プログラムの登壇順に合わせている）。
+# Speakers ページでは顔写真の横に講演情報を並べる（layouts/_shortcodes/speaker-list.html）。
 # image は assets/images/speakers/ 配下のファイル名（省略すると placeholder になる）。
-# 使えるキーは data/organizers.yaml と同じ:
-#   name / role / affiliation / url / image / bio（bio はカード下部に本文として出る）
+# abstract / bio は Markdown。未着の講演者は省略すると "Abstract and bio TBA." と出る。
 - name: Sungho Suh
   role: Assistant Professor
   affiliation: Korea University
   url: https://sites.google.com/view/sunghosuh/team
   image: suh.jpg
+  talk_title: "Human-Centric Multimodal Intelligence for Physical AI"
+  talk_time: "9:10–9:50"
+  abstract: |
+    Recent advances in generative AI and foundation models have significantly enhanced the capabilities of artificial intelligence in perception, representation learning, and reasoning. However, extending these capabilities from digital environments to the physical world requires AI systems to understand human behaviors, intentions, and interactions through heterogeneous and often incomplete sensory observations. Human-centric multimodal intelligence plays a key role in bridging this gap by integrating information from wearable sensors, vision, language, and other sensing modalities.
+
+    In this talk, I will introduce our recent research on wearable sensor-based human activity recognition, self-supervised and multimodal representation learning, and generative approaches for human motion understanding. I will also discuss our efforts to develop multimodal datasets and learning frameworks for complex real-world environments, including industrial and human-robot collaborative settings. Building on these studies, I will explore how multimodal human understanding can contribute to Physical AI systems capable of perceiving, reasoning, and acting in dynamic environments. Finally, I will highlight open challenges and future research directions toward robust, adaptive, and human-centric intelligence in the physical world.
+  bio: |
+    Sungho Suh is an Assistant Professor in the Department of Artificial Intelligence at Korea University, Seoul, Korea. Prior to joining Korea University, he was a Senior Researcher at the German Research Center for Artificial Intelligence (DFKI), Germany. He received his Ph.D. in Computer Science from the Technical University of Kaiserslautern, Germany, and previously worked as a researcher at Samsung Electro-Mechanics. His research focuses on human-centric artificial intelligence, wearable sensor-based human activity recognition, multimodal representation learning, generative AI, and Physical AI.
 
 - name: Donghyun Kim
   role: Assistant Professor
   affiliation: Korea University
   url: https://utl.korea.ac.kr/team/
   image: kim.jpg
+  talk_title: "From Compositional Grounding to Grounded Action in Generalizable Vision-Language Models"
+  talk_time: "13:00–13:40"
+  abstract: |
+    Vision-language models (VLMs) have achieved remarkable progress across a wide range of tasks, from visual perception to action in embodied AI, yet they often fail to generalize beyond their training distribution, particularly when faced with novel compositions of objects, attributes, and relations, or with unseen tasks. This talk presents our recent efforts toward building VLMs that generalize from compositional understanding to real-world action. It begins by showing that VLMs can easily fail on complex compositional queries in perception tasks, particularly in language-based object detection. It then discusses how synthetic data from generative models can be leveraged through weak-to-strong compositional learning, enabling language-based object detectors to ground complex, unseen descriptions without costly manual annotation. Next, the talk shows that data alone is insufficient: by learning disentangled and hierarchical representations that reflect the compositional structure of language, models acquire more robust and transferable grounding capabilities. Finally, it extends grounding from what to perceive to where to act, enabling spatially grounded task planning for embodied AI.
+  bio: |
+    Donghyun Kim is an Assistant Professor in the Department of Artificial Intelligence at Korea University, where he leads the Universal Transfer Learning (UTL) Lab. His research centers on generalizable multimodal models and transfer learning, with a focus on building models that remain robust under distribution shift, from compositional visual grounding and multimodal reasoning to embodied AI. Before joining Korea University in 2023, he was a Research Staff Member at the MIT-IBM Watson AI Lab. He received his Ph.D. in Computer Science from Boston University, advised by Prof. Stan Sclaroff and Prof. Kate Saenko.
 
 - name: Kuniaki Saito
   role: Senior Researcher
   affiliation: OMRON SINIC X
   url: https://ksaito-ut.github.io
   image: saito.jpeg
+  talk_title: "What Visual Models Learn and What They Miss"
+  talk_time: "13:40–14:20"
 
 - name: Lin Gu
   role: Assistant Professor
   affiliation: Tohoku University
   url: https://sites.google.com/view/linguedu/home
   image: gu.jpg
+  talk_title: "From the Cosmos to Molecules: Multimodal AI for Scientific Discovery"
+  talk_time: "15:00–15:40"
+  abstract: |
+    In this talk, I will present our recent research on multimodal AI for Science across four domains: astronomy, pharmaceutical research, palaeontology, and nuclear fusion. These studies range from enhancing astronomical observations and advancing AI-driven drug discovery to reconstructing ancient visual systems for bio-inspired camera design and developing multimodal foundation models for plasma diagnostics.
+  bio: |
+    Dr. Lin Gu is an Assistant Professor at the Research Institute of Electrical Communication, Tohoku University, Japan. His research focuses on multimodal learning, computer vision, and AI for Science, with particular interests in understanding how intelligent representations emerge from physical observations and biological evolution. He has authored approximately 130 research papers in leading venues, including NeurIPS, CVPR, ICCV, ICML, ICLR, and IEEE TPAMI. He serves as an Associate Editor for ACM Computing Surveys, Pattern Recognition, and IEEE TCSVT, and as an Area Chair for major AI conferences. He has been recognised among the world's top 2% scientists.
 
 - name: Yuta Suzuki
   role: Researcher
   affiliation: Toyota Motor Corporation
   url: https://suzuki.phd/
   image: suzuki.jpeg
+  talk_title: "Multimodal AI for Materials Science: Connecting Language, Atoms, and Experiment"
+  talk_time: "15:40–16:20"

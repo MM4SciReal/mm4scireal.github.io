@@ -1,0 +1,33 @@
+{{- /*
+  招待講演者の一覧。顔写真の横に講演タイトル・Abstract・Bio を並べる。
+  使い方: {{< speaker-list >}}（data/speakers.yaml を読む）
+
+  各講演者の要素には名前から作った id（例: sungho-suh）を付ける。
+  Program の進行表がこの id にリンクしているので、名前を変えるときは両方直すこと。
+*/ -}}
+{{- $display := 140 -}}{{- /* .speaker__photo の CSS 上のサイズと揃える */ -}}
+<div class="speaker-list">
+{{- range $i, $p := hugo.Data.speakers }}
+{{- $src := partial "profile-photo.html" (dict "key" "speakers" "image" $p.image "display" $display) }}
+<section class="speaker" id="{{ urlize $p.name }}">
+<img class="speaker__photo" src="{{ $src }}" alt="{{ $p.name }}" width="{{ $display }}" height="{{ $display }}" decoding="async"{{ if ge $i 2 }} loading="lazy"{{ end }}>
+<div class="speaker__body">
+<h2 class="speaker__name">{{ with $p.url }}<a href="{{ . }}">{{ $p.name }}</a>{{ else }}{{ $p.name }}{{ end }}</h2>
+<p class="speaker__affiliation">{{ $p.role }}{{ if and $p.role $p.affiliation }}, {{ end }}{{ $p.affiliation }}</p>
+{{- with $p.talk_title }}
+<p class="speaker__talk"><strong>{{ . }}</strong>{{ with $p.talk_time }} <span class="speaker__time">· {{ . }}</span>{{ end }}</p>
+{{- end }}
+{{- if or $p.abstract $p.bio }}
+{{- with $p.abstract }}
+<details class="speaker__more"><summary>Abstract</summary>{{ $.Page.RenderString (dict "display" "block") . }}</details>
+{{- end }}
+{{- with $p.bio }}
+<details class="speaker__more"><summary>Bio</summary>{{ $.Page.RenderString (dict "display" "block") . }}</details>
+{{- end }}
+{{- else }}
+<p><em>Abstract and bio TBA.</em></p>
+{{- end }}
+</div>
+</section>
+{{- end }}
+</div>
