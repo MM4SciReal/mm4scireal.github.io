@@ -35,6 +35,10 @@
   image: saito.jpeg
   talk_title: "What Visual Models Learn and What They Miss"
   talk_time: "13:40–14:20"
+  abstract: |
+    In this talk, Kuniaki Saito will present two projects. The first explores how to build smaller vision models that work within practical compute budgets using knowledge distillation. He will discuss the work that revisits the feature matching objective with respect to the variance of features. He will show how rebalancing the learning signal across diverse directions improves the student’s performance on a range of downstream tasks. Second, he will present a benchmark called, VideoDelta, which evaluates how well vision-language models understand what changes in a video over a fraction of a second. The analysis of this benchmark shows that there is a lot of room for improvement in the current VLMs in perceiving small visual changes.
+  bio: |
+    Kuniaki Saito is a senior researcher at OMRON SINIC X. He earned his master’s degree from the University of Tokyo in 2018 under the supervision of Professor Tatsuya Harada. He completed his PhD in 2023 under the supervision of Professor Kate Saenko. His research focuses on label-efficient learning and generalization in image recognition and vision-language models. He was included in the Stanford–Elsevier Top 2% Scientists list from 2022 to 2026.
 
 - name: Lin Gu
   role: Assistant Professor
@@ -55,3 +59,7 @@
   image: suzuki.jpeg
   talk_title: "Multimodal AI for Materials Science: Connecting Language, Atoms, and Experiment"
   talk_time: "15:40–16:20"
+  abstract: |
+    Images, spectra, and crystal structures offer complementary views of a material. This talk explores how multimodal AI can connect these views to deepen our understanding of materials. One example is joint representation learning for crystal structures and scientific text. By representing both in a common space, a model can associate patterns in atomic arrangements with descriptions of a material’s structure and properties. More broadly, materials research draws on heterogeneous data from measurements, simulations, and the scientific literature. Recent work explores the application of AI agents to the task of interpreting experimental observations by bringing together evidence from these different sources.
+  bio: |
+    Yuta Suzuki is a researcher at Toyota Motor Corporation, where he explores how AI can deepen our understanding of the structure and properties of materials. His background is in the crystal structure analysis of functional inorganic materials. He earned his doctorate from the Graduate University for Advanced Studies (SOKENDAI) in 2022 and joined Toyota the same year. His research interests span materials characterization and machine learning, with an emphasis on automating the analysis and interpretation of experimental data. He is particularly interested in how computational methods can help researchers connect individual measurements to a broader physical picture of a material.
