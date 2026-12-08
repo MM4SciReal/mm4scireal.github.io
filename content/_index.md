@@ -15,6 +15,7 @@ description: "MM4SciReal — Workshop on Multimodal AI for Science and the Real 
 
 ## News
 
+- **Dec 8, 2026**: The archival track papers are now available in the [ACCV 2026 Workshop proceedings on CVF Open Access](https://openaccess.thecvf.com/ACCV2026_workshops/MM4SciReal). Paper titles on the [accepted papers]({{< relref "accepted-papers.md" >}}) page now link to the proceedings.
 - **Nov 25, 2026**: The full [program]({{< relref "program.md" >}}) is now available, including oral session papers. For the invited talks, talk abstracts and speaker bios are available on the [Invited Speakers]({{< relref "speakers.md" >}}) page.
 - **Nov 4, 2026**: The list of [accepted papers]({{< relref "accepted-papers.md" >}}) is now available. Congratulations to all the authors!
 - **Oct 21, 2026**: Author notifications for the archival and non-archival tracks have been sent. Archival camera-ready papers are due October 24, 2026 23:59 (AoE).

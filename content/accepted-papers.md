@@ -5,6 +5,8 @@ description: "Accepted archival and non-archival papers at MM4SciReal, the Multi
 
 ## Archival Track
 
+Archival papers are published in the [ACCV 2026 Workshop proceedings on CVF Open Access](https://openaccess.thecvf.com/ACCV2026_workshops/MM4SciReal).
+
 {{< paper-table archival >}}
 
 ## Non-archival Poster Track

@@ -1,36 +1,36 @@
 archival:
   - id: W05-2
-    openreview: 7vbDnH8MRS
+    cvf: Tokura_STARE_Scene_Text-Aware_multimodal_Retrieval_for_Everyday_objects_ACCVW_2026_paper
     title: "STARE: Scene Text-Aware multimodal Retrieval for Everyday objects"
     authors: "Kento Tokura, Ryosuke Korekata, Daichi Yashima, Kei Katsumata, Kanon Amemiya, Miyu Goko, Komei Sugiura"
 
   - id: W05-3
-    openreview: 9mz8SjHszy
+    cvf: Yoshiyama_Drop_the_Details_Get_the_Gist_Dynamic_Conceptual_Representation_for_ACCVW_2026_paper
     title: "Drop the Details, Get the Gist: Dynamic Conceptual Representation for Video Recognition"
     authors: "Ryoya Yoshiyama, Bowen Wang, Yuta Nakashima"
 
   - id: W05-4
-    openreview: 9ftNqCX8yv
+    cvf: Manivannan_Bridging_Pretrained_Vision_and_Symbolic_Reasoning_Through_Intermediate-Layer_Grounding_ACCVW_2026_paper
     title: "Bridging Pretrained Vision and Symbolic Reasoning Through Intermediate-Layer Grounding"
     authors: "Girievasan Manivannan, Abhinandan Mandal"
 
   - id: W05-7
-    openreview: uawGWpmdtN
+    cvf: Chen_Motion-Guided_Cooperative_BEV_Semantic_Segmentation_Adapting_LRCP_to_Delayed_Multimodal_ACCVW_2026_paper
     title: "Motion-Guided Cooperative BEV Semantic Segmentation: Adapting LRCP to Delayed Multimodal Features"
     authors: "Shenghua Chen, Ilya Sabnani, Anton Dahbura, Krishan Sabnani"
 
   - id: W05-8
-    openreview: w9JuBWA4Nh
+    cvf: Shin_Task-Level_Selection_as_a_Strong_Baseline_for_Routing_Heterogeneous_Molecular_ACCVW_2026_paper
     title: "Task-Level Selection as a Strong Baseline for Routing Heterogeneous Molecular Experts"
     authors: "Minyoung Shin, Sujee Lee"
 
   - id: W05-13
-    openreview: VapPZQXOWY
+    cvf: Bible_Different_Timescales_Different_Signals_Multimodal_Landmark-Visibility_Prediction_in_a_Long-Term_ACCVW_2026_paper
     title: "Different Timescales, Different Signals: Multimodal Landmark-Visibility Prediction in a Long-Term Webcam Network"
     authors: "Bryceton Bible, Hairong Qi, Masahiro Toyoura"
 
   - id: W05-14
-    openreview: hiqKESmhqY
+    cvf: Cudlenco_Self-Supervised_Pretraining_for_Near-Infrared_Chemical_Property_Prediction_across_Instruments_ACCVW_2026_paper
     title: "Self-Supervised Pretraining for Near-Infrared Chemical Property Prediction across Instruments"
     authors: "Nicolae Cudlenco, Claudio Orellano, Mohamed Abushosha, Mai Said, Marcal Plans Pujolras, Leonardo Ramirez-Lopez"
 
