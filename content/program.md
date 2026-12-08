@@ -25,7 +25,7 @@ Osaka International Convention Center (Grand Cube Osaka), Osaka, Japan
 | 15:00–15:40 | **Invited Talk — [Lin Gu]({{< relref "speakers.md#lin-gu" >}})** <br> *From the Cosmos to Molecules: Multimodal AI for Scientific Discovery* |
 | 15:40–16:20 | **Invited Talk — [Yuta Suzuki]({{< relref "speakers.md#yuta-suzuki" >}})** <br> *Multimodal AI for Materials Science: Connecting Language, Atoms, and Experiment* |
 | 16:20–16:45 | **Panel Discussion** <br> Lin Gu, Sungho Suh, Kuniaki Saito, Yuta Suzuki |
-| 16:45–16:55 | **Closing Remarks & Best Paper Award** |
+| 16:45–16:55 | **Closing Remarks** |
 {class="schedule"}
 
 Invited talks are 40 minutes including Q&A. Oral presentations are 10 minutes each (8-minute talk + 2-minute Q&A). Talk abstracts and speaker bios are on the [Invited Speakers]({{< relref "speakers.md" >}}) page.
