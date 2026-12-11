@@ -33,7 +33,7 @@
   affiliation: OMRON SINIC X
   url: https://ksaito-ut.github.io
   image: saito.jpeg
-  talk_title: "What Visual Models Learn and What They Miss"
+  talk_title: "Beyond Coarse Recognition: Learning and Evaluating Fine-Grained Understanding"
   talk_time: "13:40–14:20"
   abstract: |
     In this talk, Kuniaki Saito will present two projects. The first explores how to build smaller vision models that work within practical compute budgets using knowledge distillation. He will discuss the work that revisits the feature matching objective with respect to the variance of features. He will show how rebalancing the learning signal across diverse directions improves the student’s performance on a range of downstream tasks. Second, he will present a benchmark called, VideoDelta, which evaluates how well vision-language models understand what changes in a video over a fraction of a second. The analysis of this benchmark shows that there is a lot of room for improvement in the current VLMs in perceiving small visual changes.
