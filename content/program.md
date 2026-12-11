@@ -19,7 +19,7 @@ Osaka International Convention Center (Grand Cube Osaka), Osaka, Japan
 | 11:00–12:00 | **Poster Session & Networking** (Room 1003) |
 | 12:00–13:00 | Lunch Break |
 | 13:00–13:40 | **Invited Talk — [Donghyun Kim]({{< relref "speakers.md#donghyun-kim" >}})** <br> *From Compositional Grounding to Grounded Action in Generalizable Vision-Language Models* |
-| 13:40–14:20 | **Invited Talk — [Kuniaki Saito]({{< relref "speakers.md#kuniaki-saito" >}})** <br> *What Visual Models Learn and What They Miss* |
+| 13:40–14:20 | **Invited Talk — [Kuniaki Saito]({{< relref "speakers.md#kuniaki-saito" >}})** <br> *Beyond Coarse Recognition: Learning and Evaluating Fine-Grained Understanding* |
 | 14:20–14:50 | **[Oral Session II — Multimodal Reasoning and Science](#oral-session-2)** |
 | 14:50–15:00 | Coffee Break |
 | 15:00–15:40 | **Invited Talk — [Lin Gu]({{< relref "speakers.md#lin-gu" >}})** <br> *From the Cosmos to Molecules: Multimodal AI for Scientific Discovery* |
