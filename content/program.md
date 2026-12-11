@@ -90,15 +90,11 @@ Non-archival track papers are presented in the poster session. See [Accepted Pap
 | 78 | W05-117 | Atsuyuki Miyai, Kiyoharu Aizawa, Toshihiko Yamasaki | Agents, Retrieval, and Documents |
 | 79 | W05-101 | Shivam Gupta | Agents, Retrieval, and Documents |
 
-**Notes for poster presenters**
-- Please set up your poster on your assigned board in Room 1003 before 11:00.
-- All posters must be removed immediately after the session ends at 12:00. Room 1003 must be fully cleared by 13:00.
-
 ## Information for Presenters
 
 ### Poster Presenters
 
-- Please set up your poster in Room 1003 before 11:00.
+- Please set up your poster on your assigned board in Room 1003 before 11:00.
 - All posters must be removed immediately after the session ends at 12:00. Room 1003 must be fully cleared by 13:00.
 
 ### Oral Presenters

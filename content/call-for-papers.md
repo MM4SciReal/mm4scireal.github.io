@@ -3,7 +3,7 @@ title: "Call for Papers"
 description: "Submission guidelines and important dates for MM4SciReal, the Multimodal AI for Science and the Real World workshop at ACCV 2026."
 ---
 
-> **Submissions are now closed.** The submission deadline for both tracks (October 1, 2026 23:59 AoE) has passed. Thank you to everyone who submitted. Author notifications for both tracks were sent on October 21, 2026. Archival camera-ready papers are due **October 24, 2026 23:59 (AoE)**. The list of accepted papers is available on the **[Accepted Papers]({{< relref "accepted-papers.md" >}})** page.
+> **Submissions are now closed.** Thank you to everyone who submitted. Archival track papers are published in the [ACCV 2026 Workshop proceedings on CVF Open Access](https://openaccess.thecvf.com/ACCV2026_workshops/MM4SciReal), and the list of accepted papers for both tracks is available on the **[Accepted Papers]({{< relref "accepted-papers.md" >}})** page.
 
 We invite submissions to the ACCV 2026 Workshop on **Multimodal AI for Science and the Real World**, to be held in person on December 15, 2026, at the Osaka International Convention Center (Grand Cube Osaka).
 
@@ -11,7 +11,7 @@ Scientific and real-world phenomena are rarely observed directly or completely. 
 
 We welcome contributions from computer vision, multimodal learning, scientific machine learning, sensing, foundation models, causal inference, world modeling, and relevant domain sciences.
 
-## Topic of Interest
+## Topics of Interest
 
 We welcome submissions on (but not limited to):
 
