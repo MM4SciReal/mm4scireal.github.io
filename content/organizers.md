@@ -15,7 +15,7 @@ description: "Organizing and program committee for MM4SciReal, the Multimodal AI
 - Yugo Kubota (Kyushu University)
 - Masashi Tahara (Kyushu University)
 - Jiseok Lee (Kyushu University)
-- Shinnosuke Matshuo (Kyushu University)
+- Shinnosuke Matsuo (Kyushu University)
 - Yasuto Tamura (Osaka Metropolitan University)
 
 ## Contact
