@@ -94,6 +94,10 @@ Non-archival track papers are presented in the poster session. See [Accepted Pap
 
 ### Poster Presenters
 
+- **Poster size:** maximum 68 × 42 inches (1,727.2 × 1,066.8 mm), width × height, in **landscape** orientation. Smaller posters are also acceptable. The 42-inch height allows printing on standard 42-inch-wide roll paper.
+- If you use the Official Poster Printing Service, the maximum size is 1,726 × 1,040 mm (width × height).
+- Authors are responsible for preparing and printing their posters and for ensuring that they comply with the size requirements.
+- We recommend a clear layout with large, readable text and figures. Posters should highlight the main contributions and results rather than reproduce the full paper.
 - Please set up your poster on your assigned board in Room 1003 before 11:00.
 - All posters must be removed immediately after the session ends at 12:00. Room 1003 must be fully cleared by 13:00.
 
