@@ -75,7 +75,7 @@ Non-archival track papers are presented in the poster session. See [Accepted Pap
 | 63 | W05-106 | Sehyeok Oh, Jaimyun Jung, Junyong Choi, Yoon-Ho Lee, Young-Hee Cho, Mingi Oh, Ho Won Lee | Materials Science |
 | 64 | W05-107 | Hoang Hai Nam Nguyen, Minh Tien Tran, Se-Jong Kim, Hoheok Kim, Seong-Hoon Kang, Ho Won Lee | Materials Science |
 | 65 | W05-108 | Hoang Hai Nam Nguyen, Chihun Lee, Chan Park, Ho Won Lee | Materials Science |
-| 66 | W05-111 | Hoheok Kim, Sehyeok Oh, Jaimyun Jung, Se-jong Kim, Ho Won Lee | Materials Science |
+| 66 | W05-111 | Hoheok Kim, Sehyeok Oh, Jaimyun Jung, Se-Jong Kim, Ho Won Lee | Materials Science |
 | 67 | W05-113 | Mingi Oh, Junseok Yoon, Jee Hyuk Ahn, Seong-Hoon Kang, Young-Seok Oh | Materials Science |
 | 68 | W05-105 | Taehan Lee, Hyeonah Jang, Donggeon Lee, Donghee Son, Sang Woo Kim | Industrial Inspection and Real-World Sensing |
 | 69 | W05-115 | Kyoungoh Lee, Sangwon Kim, Kwang-Ju Kim | Industrial Inspection and Real-World Sensing |

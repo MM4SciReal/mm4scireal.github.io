@@ -26,7 +26,7 @@ description: "MM4SciReal — Workshop on Multimodal AI for Science and the Real 
 - **Jul 30, 2026**: The workshop website is now live.
 - **Jul 27, 2026**: MM4SciReal has been accepted as a workshop at [ACCV 2026](https://accv2026.org)!
 
-{{< button href="/accepted-papers/" >}}View Accepted Papers{{< /button >}}
+{{< button href="/program/" >}}View Program{{< /button >}}
 
 ## Overview
 
@@ -61,7 +61,7 @@ See the full **[Call for Papers]({{< relref "call-for-papers.md" >}})** for subm
 
 ## Venue
 
-Room 1001, Osaka International Convention Center (Grand Cube Osaka), Osaka, Japan.
+Room 1001, Osaka International Convention Center (Grand Cube Osaka), Osaka, Japan. For access information, see the [ACCV 2026 venue page](https://accv2026.org/venue/).
 
 ## Sponsors
 
