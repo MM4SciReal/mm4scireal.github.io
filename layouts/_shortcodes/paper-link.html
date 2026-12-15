@@ -1,0 +1,7 @@
+{{- /*
+  採択論文のタイトルを CVF Open Access へのリンクにする。使い方: {{< paper-link W05-3 >}}
+*/ -}}
+{{- $id := .Get 0 -}}
+{{- $paper := index (where hugo.Data.accepted_papers.archival "id" $id) 0 -}}
+{{- if not $paper }}{{ errorf "paper-link: data/accepted_papers.yaml の archival に %q が無い (%s)" $id .Position }}{{ end -}}
+<a href="{{ partial "paper-url.html" $paper }}">{{ $paper.title }}</a>

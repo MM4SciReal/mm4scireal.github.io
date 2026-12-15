@@ -16,7 +16,7 @@
 <tbody>
 {{- range $papers }}
 <tr><td>{{ .id }}</td>
-{{- if $withTitle }}<td>{{ if .cvf }}<a href="https://openaccess.thecvf.com/content/ACCV2026W/MM4SciReal/html/{{ .cvf }}.html">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</td>{{ end -}}
+{{- if $withTitle }}<td>{{ if .cvf }}<a href="{{ partial "paper-url.html" . }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</td>{{ end -}}
 <td>{{ .authors }}</td></tr>
 {{- end }}
 </tbody>

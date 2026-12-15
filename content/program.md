@@ -34,19 +34,19 @@ Invited talks are 40 minutes including Q&A. Oral presentations are 10 minutes ea
 
 | Time | Paper |
 |---|---|
-| 10:00–10:10 | **Drop the Details, Get the Gist: Dynamic Conceptual Representation for Video Recognition** <br> Ryoya Yoshiyama, Bowen Wang, Yuta Nakashima |
-| 10:10–10:20 | **Motion-Guided Cooperative BEV Semantic Segmentation: Adapting LRCP to Delayed Multimodal Features** <br> Shenghua Chen, Ilya Sabnani, Anton Dahbura, Krishan Sabnani |
-| 10:20–10:30 | **Different Timescales, Different Signals: Multimodal Landmark-Visibility Prediction in a Long-Term Webcam Network** <br> Bryceton Bible, Hairong Qi, Masahiro Toyoura |
-| 10:30–10:40 | **STARE: Scene Text-Aware multimodal Retrieval for Everyday objects** <br> Kento Tokura, Ryosuke Korekata, Daichi Yashima, Kei Katsumata, Kanon Amemiya, Miyu Goko, Komei Sugiura |
+| 10:00–10:10 | **{{< paper-link W05-3 >}}** <br> Ryoya Yoshiyama, Bowen Wang, Yuta Nakashima |
+| 10:10–10:20 | **{{< paper-link W05-7 >}}** <br> Shenghua Chen, Ilya Sabnani, Anton Dahbura, Krishan Sabnani |
+| 10:20–10:30 | **{{< paper-link W05-13 >}}** <br> Bryceton Bible, Hairong Qi, Masahiro Toyoura |
+| 10:30–10:40 | **{{< paper-link W05-2 >}}** <br> Kento Tokura, Ryosuke Korekata, Daichi Yashima, Kei Katsumata, Kanon Amemiya, Miyu Goko, Komei Sugiura |
 {class="schedule"}
 
 ## Oral Session II — Multimodal Reasoning and Science (14:20–14:50, Room 1001) {#oral-session-2}
 
 | Time | Paper |
 |---|---|
-| 14:20–14:30 | **Bridging Pretrained Vision and Symbolic Reasoning Through Intermediate-Layer Grounding** <br> Girievasan Manivannan, Abhinandan Mandal |
-| 14:30–14:40 | **Task-Level Selection as a Strong Baseline for Routing Heterogeneous Molecular Experts** <br> Minyoung Shin, Sujee Lee |
-| 14:40–14:50 | **Self-Supervised Pretraining for Near-Infrared Chemical Property Prediction across Instruments** <br> Nicolae Cudlenco, Claudio Orellano, Mohamed Abushosha, Mai Said, Marcal Plans Pujolras, Leonardo Ramirez-Lopez |
+| 14:20–14:30 | **{{< paper-link W05-4 >}}** <br> Girievasan Manivannan, Abhinandan Mandal |
+| 14:30–14:40 | **{{< paper-link W05-8 >}}** <br> Minyoung Shin, Sujee Lee |
+| 14:40–14:50 | **{{< paper-link W05-14 >}}** <br> Nicolae Cudlenco, Claudio Orellano, Mohamed Abushosha, Mai Said, Marcal Plans Pujolras, Leonardo Ramirez-Lopez |
 {class="schedule"}
 
 ## Poster Session (11:00–12:00, Room 1003)
@@ -95,6 +95,7 @@ Non-archival track papers are presented in the poster session. See [Accepted Pap
 ### Poster Presenters
 
 - For poster size, orientation, and printing, please follow the [ACCV 2026 Poster Preparation and Printing guidelines](https://accv2026.org/poster-preparation-and-printing/).
+- For the location of your board in Room 1003, see the official [Poster Area Allocation for ACCV 2026 Workshops](https://accv2026.org/wp-content/uploads/2026/12/WorkshopPosterRoom1003.pdf) (PDF).
 - Please set up your poster on your assigned board in Room 1003 before 11:00.
 - All posters must be removed immediately after the session ends at 12:00. Room 1003 must be fully cleared by 13:00.
 
